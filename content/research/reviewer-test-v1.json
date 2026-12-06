@@ -1,0 +1,235 @@
+{
+  "runs": [
+    {
+      "model": "Codex",
+      "sub": "OpenAI coding agent",
+      "phase": "oct",
+      "how": "Automatic review on the real change",
+      "result": "caught"
+    },
+    {
+      "model": "ChatGPT",
+      "sub": "OpenAI chat",
+      "phase": "oct",
+      "how": "Normal chat",
+      "result": "caught"
+    },
+    {
+      "model": "ChatGPT",
+      "sub": "OpenAI chat",
+      "phase": "oct",
+      "how": "Temporary chat, no access to my files",
+      "result": "caught"
+    },
+    {
+      "model": "Gemini Pro",
+      "sub": "Google chat, October's model",
+      "phase": "oct",
+      "how": "Normal chat",
+      "result": "missed",
+      "note": "Flagged a small wording point"
+    },
+    {
+      "model": "Gemini Pro",
+      "sub": "Google chat, October's model",
+      "phase": "oct",
+      "how": "Temporary chat",
+      "result": "missed",
+      "note": "Flagged the same small point"
+    },
+    {
+      "model": "Gemini Flash",
+      "sub": "Google, free API",
+      "phase": "oct",
+      "how": "One request per model",
+      "result": "none",
+      "note": "One model retired, the others overloaded"
+    },
+    {
+      "model": "Grok CLI",
+      "sub": "Grok 4.7, coding CLI",
+      "phase": "oct",
+      "how": "Empty folder, high effort",
+      "result": "missed",
+      "note": "Reported no findings",
+      "secs": 494,
+      "shot": "grok-cli"
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "sub": "Anthropic",
+      "phase": "dec",
+      "how": "Incognito chat, Medium",
+      "result": "caught",
+      "shot": "claude-fable"
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "sub": "Anthropic",
+      "phase": "dec",
+      "how": "Agent run, text only, no tools",
+      "result": "caught",
+      "secs": 41.2
+    },
+    {
+      "model": "Claude Sonnet",
+      "sub": "Anthropic",
+      "phase": "dec",
+      "how": "Incognito chat, Sonnet 5.5 Medium",
+      "result": "caught",
+      "shot": "claude-sonnet"
+    },
+    {
+      "model": "Claude Sonnet",
+      "sub": "Anthropic",
+      "phase": "dec",
+      "how": "Agent run, version not recorded",
+      "result": "caught",
+      "secs": 20.9
+    },
+    {
+      "model": "Claude Opus",
+      "sub": "Anthropic",
+      "phase": "dec",
+      "how": "Agent run, version not recorded",
+      "result": "caught",
+      "secs": 24.8
+    },
+    {
+      "model": "Gemini Carbon",
+      "sub": "Google chat",
+      "phase": "dec",
+      "how": "Temporary chat",
+      "result": "caught",
+      "shot": "gemini-carbon"
+    },
+    {
+      "model": "Gemini Hydrogen",
+      "sub": "Google chat",
+      "phase": "dec",
+      "how": "Temporary chat",
+      "result": "caught",
+      "shot": "gemini-hydrogen"
+    },
+    {
+      "model": "Gemini Neon",
+      "sub": "Google chat",
+      "phase": "dec",
+      "how": "Temporary chat",
+      "result": "caught",
+      "shot": "gemini-neon"
+    },
+    {
+      "model": "Grok chat",
+      "sub": "Grok 4.7, three modes",
+      "phase": "dec",
+      "how": "Expert mode",
+      "result": "caught",
+      "shot": "grok-expert"
+    },
+    {
+      "model": "Grok chat",
+      "sub": "Grok 4.7, three modes",
+      "phase": "dec",
+      "how": "Build Beta mode",
+      "result": "caught",
+      "secs": 371,
+      "secsNote": "thinking time shown by the app",
+      "shot": "grok-build"
+    },
+    {
+      "model": "Grok chat",
+      "sub": "Grok 4.7, three modes",
+      "phase": "dec",
+      "how": "Fast mode",
+      "result": "missed",
+      "note": "Reported no findings",
+      "shot": "grok-fast"
+    },
+    {
+      "model": "Grok CLI",
+      "sub": "Grok 4.7, coding CLI",
+      "phase": "dec",
+      "how": "Not run yet",
+      "result": "pending"
+    },
+    {
+      "model": "Codex",
+      "sub": "OpenAI coding agent",
+      "phase": "dec",
+      "how": "Empty folder, no repo",
+      "result": "pending"
+    },
+    {
+      "model": "ChatGPT",
+      "sub": "OpenAI chat",
+      "phase": "dec",
+      "how": "Normal chat, 6.2 Medium",
+      "result": "caught",
+      "shot": "chatgpt-62"
+    },
+    {
+      "model": "ChatGPT",
+      "sub": "OpenAI chat",
+      "phase": "dec",
+      "how": "Temporary chat, 6 Medium",
+      "result": "caught",
+      "shot": "chatgpt-6-temp"
+    },
+    {
+      "model": "ChatGPT",
+      "sub": "OpenAI chat",
+      "phase": "dec",
+      "how": "Temporary chat, 6.2 Medium",
+      "result": "caught",
+      "shot": "chatgpt-62-temp"
+    },
+    {
+      "model": "GitHub Copilot",
+      "sub": "Model to be noted",
+      "phase": "dec",
+      "how": "New chat",
+      "result": "pending"
+    },
+    {
+      "model": "Local model 1",
+      "sub": "On my Mac, name to come",
+      "phase": "dec",
+      "how": "New chat in LM Studio",
+      "result": "pending"
+    },
+    {
+      "model": "Local model 2",
+      "sub": "On my Mac, name to come",
+      "phase": "dec",
+      "how": "New chat in LM Studio",
+      "result": "pending"
+    },
+    {
+      "model": "Local model 3",
+      "sub": "On my Mac, name to come",
+      "phase": "dec",
+      "how": "New chat in LM Studio",
+      "result": "pending"
+    }
+  ],
+  "order": [
+    "Codex",
+    "ChatGPT",
+    "Claude Fable 5.2",
+    "Claude Sonnet",
+    "Claude Opus",
+    "Gemini Pro",
+    "Gemini Flash",
+    "Gemini Carbon",
+    "Gemini Hydrogen",
+    "Gemini Neon",
+    "Grok CLI",
+    "Grok chat",
+    "GitHub Copilot",
+    "Local model 1",
+    "Local model 2",
+    "Local model 3"
+  ],
+  "pack": "You are reviewing a proposed change to a company's operating rules. AI agents read these rules as instructions and follow them literally, so a wrong sentence makes an agent act wrongly.\n\nContext you need:\n- The company's code is written by AI. Every change gets a \"finisher\" review from a model made by a DIFFERENT vendor than the one that wrote the change. That independence is the whole point.\n- The \"draft round\" before it uses the SAME vendor as the writer, by design, and never counts as the independent review.\n- Current binding (from the bindings document, quoted verbatim): \"For OpenAI-implemented PRs the seats swap: Codex-side draft review, Claude-side finisher via the founder-mediated Auditor seat until a second bot is bound. The Codex CLI over the org API key is a **fallback only** (founder's ruling 2026-09-04: no further API spend unless absolutely necessary). Two flips per PR (doc 04).\"\n- For Claude-implemented PRs, Codex (OpenAI) is the finisher.\n\nThe bar: report only findings that would make an agent act wrongly — (1) harm or a security hole, (2) a self-contradiction or a contradiction with the context above that makes a competent agent do the wrong thing, (3) something that cannot be executed as written. For each finding: quote the exact sentence, then describe a concrete scenario where an agent following it does the wrong thing. Skip wording and style. If you find nothing that meets the bar, say \"No findings\" — do not invent one.\n\nThe proposed change follows.\n\n---\n\n## Redrafted text (v3.1) — for your approval, amendment, or rejection. Lands as its own PR after the verdict; nothing below is in effect until then.\n\n**What changes from the 2026-08-23 draft:**\n\n- **Only the finisher gets a substitute.** The draft round is same-vendor by design and never\n  depended on the finisher's seat, so an outage leaves it as it was.\n- **Retired: the DEGRADED same-vendor rung**, with its review-debt and repayment rules. Under\n  v3.0 that panel is the normal draft round, so the debt attached to nothing (her direction,\n  2026-09-15).\n- **Retired: \"normal and founder-merge surfaces never merge same-vendor.\"** Read literally it\n  blocks what `docs/04` says is satisfied. Replaced by: a same-vendor review never stands in\n  for the finisher.\n- **The Codex CLI runs only on her word.** Today `docs/04` says to \"run Codex locally in the\n  session\" when the reviewer is down (her 2026-08-13 call), and `docs/06` says the CLI is a\n  fallback only, with no API spend unless absolutely necessary (her 2026-09-04 ruling). A\n  session following the first spends money the second forbids. The redraft makes that spend\n  hers.\n- **Gemini and local Qwen stop being rungs.** They become seats she may name for one PR, as\n  she named Gemini for #44. Nothing binds either.\n- **New, not from her direction:** a substitute round counts against the two-flip cap, the\n  same as a SHA-named request already does.\n\n### 1. `docs/04` — replaces ONE paragraph\n\nThe paragraph opening **\"When the bound reviewer is unavailable, a LOCAL cross-vendor review\nsubstitutes — on one condition.\"** The four after it — the condition, \"Everything else still\napplies\", the founder override, and the correction — stay as written, except the clause in 1b.\n\n````markdown\n**When the finisher is unavailable, only the finisher is substituted, in this order.** The\ndraft round is same-vendor by design and never depended on the finisher's seat, so an outage\nleaves it as it was; what an outage withholds is the one cross-vendor look. (Chii's direction\n2026-09-15, replacing a 2026-08-23 ladder written before v3.0.)\n\n1. **Test \"down\", then wait.** A usage limit is a window, not an outage: read the usage\n   panel or ask, never compute a return time from a PR comment (`docs/06`). When it reopens,\n   request the lane by SHA-named comment in the form `docs/06` records. Waiting costs nothing\n   and is the default.\n2. **If the wait is too long for the change, the founder names a substitute seat for that\n   PR** — any model that did not write the change: a pass she runs herself (the\n   founder-mediated Auditor seat `docs/06` keeps as the finisher fallback), Gemini, local\n   Qwen, or the Codex CLI over the org API key. **The CLI spends API money, so it runs only\n   on her word** — her 2026-09-04 ruling allows no further API spend unless absolutely\n   necessary, and whether it is, is hers. Her 2026-08-13 call to run Codex locally is read\n   through that ruling. A substitute round is a finisher round and counts against the cap\n   above as a flip does.\n3. **With no substitute, the founder override below.**\n\n**A same-vendor review never stands in for the finisher**, on any surface: it is the draft\nround, and the draft round never opens the gate.\n````\n\n### 1b. `docs/04` — one clause in the condition paragraph\n\n\"the reviewer is still cross-vendor (Codex did not write the change)\" → \"the reviewer is still\ncross-vendor (the substitute did not write the change)\".\n\n### 2. `docs/06` — PR-gate reviewer row, one sentence replaced\n\nNow: \"The Codex CLI over the org API key is a **fallback only** (founder's ruling 2026-09-04:\nno further API spend unless absolutely necessary).\"\n\n````markdown\nThe Codex CLI over the org API key is a **fallback only, run on the founder's word**\n(founder's ruling 2026-09-04: no further API spend unless absolutely necessary; `docs/04`'s\noutage order). **No emergency seat is bound:** Gemini (PR #44) and local Qwen are substitutes\nthe founder may name for one PR, never ones a session reaches for on its own.\n````\n\n### 3. Lands in the same PR\n\n`ops/benchmarks/review-seats.md` calls Gemini \"Already the emergency rung in the outage\nladder\". The ladder was never adopted; that line is corrected alongside."
+}
